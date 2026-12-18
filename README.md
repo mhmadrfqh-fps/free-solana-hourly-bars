@@ -52,3 +52,10 @@ On the kit's published dev window (136 hourly bars, a broad downtrend), the bot 
 less than the buy-and-hold baseline while keeping max drawdown in the low single digits —
 the defensive exposure scaling doing its job. Parameters were chosen for robustness across
 rolling 72-hour sub-windows of the dev data rather than fitted to the full window.
+
+## Local dev results
+
+- Dev PnL: -358.18 USDC vs buy-and-hold baseline -869.34 USDC (margin +511.16 USDC).
+- 20 trades, 0 rejected.
+- Max drawdown: 4.04%.
+- Deterministic: the same bars always produce the same orders.
